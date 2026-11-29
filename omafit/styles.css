@@ -87,8 +87,7 @@ h1 em { font-style: italic; background: var(--grad); -webkit-background-clip: te
   background: #0f1115;
 }
 .phones .phone { position: absolute; }
-.phones .p1 { left: 0; top: 40px; transform: rotate(-5deg); }
-.phones .p2 { right: 0; top: 0; transform: rotate(4deg); }
+.phones .p2 { left: 50%; top: 0; transform: translateX(-50%) rotate(4deg); }
 
 /* ---------- buttons ---------- */
 .button {
