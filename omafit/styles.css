@@ -211,3 +211,11 @@ footer { border-top: 1px solid var(--border); padding: 28px 16px 44px; text-alig
   .note-body { padding: 40px 20px 20px; }
   .share-buttons .button { flex: 1 1 calc(50% - 10px); }
 }
+
+/* ---------- privacy + support pages ---------- */
+.doc { max-width: 760px; padding-top: 48px; }
+.doc .updated { color: var(--muted); font-size: 0.95rem; }
+.doc h2 { font-size: clamp(1.35rem, 3.5vw, 1.7rem); margin-top: 36px; }
+.doc ul { padding-left: 22px; margin: 0 0 14px; }
+.doc li { margin-bottom: 6px; }
+.doc .faq { padding: 0; }
